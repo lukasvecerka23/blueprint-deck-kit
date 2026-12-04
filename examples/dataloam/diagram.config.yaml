@@ -1,0 +1,86 @@
+# diagram.config.yaml: "DataLoam", a public example for Blueprint Deck Kit.
+# A high-level product view of DataLoam (https://www.dataloam.io/), a database client with built-in AI for VS Code
+# and Cursor. Built only from public sources: no internal code, infrastructure or vendor details.
+version: 2
+
+# ---------------------------------------------------------------- shared by every diagram in the file
+project:
+  name: "DataLoam"
+  subtitle: "How it works · product view"
+  maturity: running
+  one_liner: "The VS Code database client with built-in AI."
+
+branding:
+  website: "https://www.dataloam.io/"
+  theme: midnight
+  primary: "#79c0ff"                   # the site's code blue
+  secondary: "#7ee787"                 # the site's code green
+  shape: rounded
+  logo: ""                             # taken from the website (the stacked bars with eyes), stored inline
+  name_rules: ["DataLoam (capital D and L)", "Say VS Code and Cursor, not just VS Code, where both apply"]
+
+sources:
+  include:
+    - "https://www.dataloam.io/"
+    - "https://www.dataloam.io/pricing"
+    - "https://github.com/VPALGO-s-r-o/DataLoam#readme"
+  exclude: []
+  priority: ["https://www.dataloam.io/pricing", "https://www.dataloam.io/", "https://github.com/VPALGO-s-r-o/DataLoam#readme"]
+  derive_status_from: []
+  on_conflict: report
+  cite_sources: true
+  invent: never
+
+behaviour:
+  hero: true
+  tour_position: auto
+  zoom_to_focus: true
+  edges_filter_by_view: true
+  edge_labels: focus
+  particles: main-flow
+  overview_edges: all
+  legend: collapsed
+  editor: true
+  keyboard: true
+
+workflow:
+  confirm_structure: false
+  pause_after_extract: false
+  output: "index.html"
+  read_only_copy: false
+
+comments: >
+  Keep it high level: describe how the product works for its users. No internal services, hosting, vendors,
+  endpoints, libraries or code paths. Link to dataloam.io.
+
+# ---------------------------------------------------------------- one diagram
+diagrams:
+  - id: dataloam
+    name: "DataLoam, how it works"
+    type: architecture
+    viewpoint: product
+    focus: "What happens where: in the editor, on your machine, in your databases and online"
+    audience:
+      who: [developers, customers]
+      goal: "Understand what DataLoam does and how the AI assistant works with your schema"
+      tone: plain
+      language: en
+    map:
+      detail: overview
+      technology: from-viewpoint
+      external: []
+      customer_owned: ["Your databases"]
+      status: { enabled: false }
+    personas:
+      enabled: true
+      on_map: true
+    views:
+      presets: [overview]
+      custom:
+        - "Everyday SQL: the database client without AI"
+        - "Ask the AI: from a question to a query in your file"
+        - "Schema index: what stays on your machine and feeds the AI"
+        - "Free → Pro: from install to the paid plan"
+    tour:
+      steps: 12
+      story: "From install to a query the AI wrote, then the index and the plans"

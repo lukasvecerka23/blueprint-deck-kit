@@ -15,6 +15,9 @@ Where a release has both, **Skill and decks** is what you get by updating the sk
 
 - **Install with the skills CLI:** `npx skills add lukasvecerka23/blueprint-deck-kit` (needs Node) is listed next to the
   install script on the website, in the docs and in the README.
+- New example: `dataloam`, a database client with built-in AI for VS Code and Cursor, explained at a high level from
+  its public website and README (product viewpoint, personas on the map). Gallery cards can now link to the product's
+  own website.
 
 ## 0.7.3 (2026-10-28)
 

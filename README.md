@@ -197,6 +197,7 @@ Open them from [`examples/`](examples/) or the [gallery](https://blueprintdeck.d
 - `postgresql`: how PostgreSQL works, a technical view built from the official docs
 - `online-boutique`: Google's microservices demo, built from its code alone (unofficial)
 - `meetbuddy`: a macOS meeting recorder from its code, a product and a technical diagram in one file (unofficial)
+- `dataloam`: [DataLoam](https://www.dataloam.io/), a database client with built-in AI for VS Code, explained at a high level from its public website and README
 
 ## Security
 

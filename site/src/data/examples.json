@@ -82,5 +82,24 @@
     "accent2": "#8e9df3",
     "diagrams": 2,
     "home": false
+  },
+  {
+    "slug": "dataloam",
+    "title": "DataLoam, how it works",
+    "description": "A database client with built-in AI for VS Code and Cursor, explained at a high level from its public website: what runs in the editor, what stays on your machine and what the AI does. Product viewpoint, personas on the map.",
+    "tags": [
+      "Product viewpoint",
+      "Personas",
+      "From a website"
+    ],
+    "theme": "dark",
+    "accent": "#79c0ff",
+    "accent2": "#7ee787",
+    "diagrams": 1,
+    "home": false,
+    "website": {
+      "url": "https://www.dataloam.io/",
+      "label": "dataloam.io"
+    }
   }
 ]
