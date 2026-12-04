@@ -12,6 +12,7 @@ export interface Example {
   accent2: string;
   diagrams: number;
   home?: boolean; // false: only in the gallery, not on the landing page (it shows the first one live and four cards)
+  website?: { url: string; label: string }; // the product's own site, linked from the gallery card
 }
 
 // the list itself is in examples.json, so scripts/sync.mjs can read it too (it writes each deck's title and

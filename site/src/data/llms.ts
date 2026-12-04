@@ -46,7 +46,7 @@ ${PAGES.map(p => `- [${p.title}](${U}${p.path}): ${p.text}`).join("\n")}
 
 ## Examples
 
-${EXAMPLES.map(e => `- [${e.title}](${U}/examples/${e.slug}/): ${e.description}`).join("\n")}
+${EXAMPLES.map(e => `- [${e.title}](${U}/examples/${e.slug}/): ${e.description}${e.website ? ` Website: ${e.website.url}` : ""}`).join("\n")}
 
 ## Optional
 

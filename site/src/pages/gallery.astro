@@ -40,6 +40,7 @@ import { SITE } from "../data/site";
                   <span class="btn" data-size="sm" data-variant="secondary" aria-disabled="true">Coming soon</span>
                 )}
                 <a href={`${SITE.repo}/tree/main/examples/${e.slug}`} class="btn" data-size="sm" data-variant="ghost"><Icon name="github" class="size-3.5" /> View on GitHub</a>
+                {e.website && <a href={e.website.url} class="btn" data-size="sm" data-variant="ghost" target="_blank" rel="noopener"><Icon name="external-link" class="size-3.5" /> {e.website.label}</a>}
               </div>
             </div>
           </article>
